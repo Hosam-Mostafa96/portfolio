@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حسام مصطفى، مهندس تخطيط إنتاج وباني تطبيقات</title>
+<meta name="description" content="حسام مصطفى: مهندس تخطيط إنتاج وباني تطبيقات عربية على الويب، رفيق، أوراد، صُحبة، وَرَق، مصروفاتي، دفتر، ولوحة متابعة الإنتاج.">
+<meta property="og:title" content="حسام مصطفى، مهندس تخطيط إنتاج وباني تطبيقات">
+<meta property="og:description" content="سبعة تطبيقات عربية على الويب: قرآن وعبادات، قراءة ومعرفة، إنتاج ومال.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230B2D6B'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='36' font-weight='700' fill='%23fff' text-anchor='middle'%3E%D8%AD%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0B2D6B; --ink-2:#1B3A6B; --muted:#5A6B8C; --paper:#F8FAFF; --card:#fff;
+  --line:#DCE6F5; --sky:#4F8CC9; --gold:#C0975A; --radius:26px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; color:var(--ink); font-family:'IBM Plex Sans Arabic',system-ui,-apple-system,sans-serif;
+  background:
+    radial-gradient(1100px 620px at 88% -8%, #E6F0FD 0%, rgba(230,240,253,0) 62%),
+    radial-gradient(900px 520px at 6% 2%, #FDF5E8 0%, rgba(253,245,232,0) 58%),
+    var(--paper);
+  -webkit-font-smoothing:antialiased;
+}
+body.en{font-family:'IBM Plex Sans Arabic',ui-sans-serif,system-ui,sans-serif}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+/* header */
+.site-head{position:sticky;top:0;z-index:50;background:rgba(248,250,255,.82);backdrop-filter:saturate(140%) blur(14px);border-bottom:1px solid var(--line)}
+.head-in{display:flex;align-items:center;gap:18px;height:74px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;font-size:16.5px}
+.brand .mark{width:40px;height:40px;border-radius:13px;background:linear-gradient(150deg,#16407f,#0B2D6B);color:#fff;display:grid;place-items:center;font-weight:700;font-size:19px;box-shadow:0 6px 16px -6px rgba(11,45,107,.7)}
+.nav{display:flex;gap:26px;margin-inline-start:26px}
+.nav a{text-decoration:none;font-size:14.5px;color:var(--muted);font-weight:500;transition:color .2s}
+.nav a:hover{color:var(--ink)}
+.head-actions{margin-inline-start:auto;display:flex;align-items:center;gap:12px}
+.lang{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:9px 15px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit;transition:.2s}
+.lang:hover{border-color:#bfd2ec}
+.lang svg{width:15px;height:15px;opacity:.7}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:.25s}
+.btn svg{width:16px;height:16px}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{transform:translateY(-2px);box-shadow:0 14px 28px -14px rgba(11,45,107,.75)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:#bfd2ec;transform:translateY(-2px)}
+.btn-light{background:#fff;color:var(--ink)}
+.btn-light:hover{transform:translateY(-2px);box-shadow:0 16px 30px -18px rgba(0,0,0,.5)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center;padding:74px 0 40px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12px;letter-spacing:.16em;font-weight:600;color:var(--muted)}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(192,151,90,.16)}
+h1{font-size:clamp(31px,4.1vw,52px);line-height:1.16;letter-spacing:-.01em;margin:18px 0 0;font-weight:700}
+h1 .accent{color:var(--gold)}
+.lead{margin:20px 0 0;max-width:46ch;font-size:17px;line-height:1.85;color:var(--muted)}
+.hero-actions{display:flex;align-items:center;gap:10px;margin-top:30px;flex-wrap:wrap}
+.icon-btn{width:48px;height:48px;border-radius:999px;border:1px solid var(--line);background:#fff;display:grid;place-items:center;color:var(--ink);text-decoration:none;transition:.2s}
+.icon-btn:hover{border-color:#bfd2ec;transform:translateY(-2px)}
+.icon-btn svg{width:19px;height:19px}
+.stats{display:flex;align-items:center;gap:26px;margin-top:38px}
+.stat b{display:block;font-size:26px;font-weight:700;line-height:1.1}
+.stat span{font-size:13px;color:var(--muted)}
+.stat-div{width:1px;height:38px;background:var(--line)}
+
+.phone-stage{position:relative;display:grid;place-items:center;min-height:560px}
+.phone-stage::before{content:"";position:absolute;inset:6% 4%;border-radius:50%;background:radial-gradient(closest-side,rgba(79,140,201,.30),transparent 72%),radial-gradient(closest-side at 72% 74%,rgba(192,151,90,.28),transparent 70%);filter:blur(6px)}
+.phone{position:relative;width:288px;aspect-ratio:9/17.2;border-radius:46px;padding:11px;background:linear-gradient(160deg,#173a70,#081a3a);box-shadow:0 44px 80px -34px rgba(11,45,107,.6),0 0 0 1px rgba(255,255,255,.10) inset}
+.phone-screen{height:100%;border-radius:37px;background:radial-gradient(120% 55% at 50% -6%,#21569E 0%,rgba(33,86,158,0) 62%),radial-gradient(90% 40% at 50% 108%,rgba(192,151,90,.28) 0%,rgba(192,151,90,0) 65%),linear-gradient(170deg,#0F2A56,#081A3A);padding:16px 14px 18px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.notch{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:84px;height:19px;border-radius:999px;background:#06132b}
+.p-status{display:flex;justify-content:space-between;align-items:center;font-size:10.5px;color:rgba(255,255,255,.55);padding:2px 8px 0;font-weight:500}
+.p-title{color:#fff;font-size:15px;font-weight:600;padding:6px 6px 0;margin-top:auto}
+.p-sub{color:rgba(255,255,255,.5);font-size:10.5px;padding:0 6px}
+.app-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px 8px;margin-top:10px;padding:0 4px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none}
+.tile i{width:60px;height:60px;border-radius:17px;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:19px;color:#fff;box-shadow:0 10px 18px -8px rgba(0,0,0,.6);transition:transform .2s}
+.tile:hover i{transform:translateY(-3px)}
+.tile span{font-size:10px;color:rgba(255,255,255,.8);font-weight:500}
+.p-hint{text-align:center;font-size:10.5px;color:rgba(255,255,255,.5);padding:6px 0 2px}
+.p-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:3px}
+.p-card b{font-size:11px;color:#fff;font-weight:600}
+.p-card span{font-size:9.5px;color:rgba(255,255,255,.55);line-height:1.6}
+
+/* sections */
+.sec{padding:72px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:26px;flex-wrap:wrap;margin-bottom:34px}
+h2{font-size:clamp(28px,3.4vw,42px);line-height:1.12;letter-spacing:-.01em;margin:14px 0 0;font-weight:700}
+.sec-note{margin:12px 0 0;color:var(--muted);font-size:15.5px;max-width:52ch;line-height:1.8}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter{padding:9px 17px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);font-size:13.5px;font-weight:500;cursor:pointer;font-family:inherit;transition:.2s}
+.filter:hover{border-color:#bfd2ec;color:var(--ink)}
+.filter.on{background:var(--ink);border-color:var(--ink);color:#fff}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+.app{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;color:inherit;transition:.28s}
+a.app:hover{transform:translateY(-5px);box-shadow:0 30px 56px -32px rgba(11,45,107,.5);border-color:#c7d8ef}
+.app-top{padding:22px;min-height:168px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;position:relative;overflow:hidden}
+.app-top::after{content:"";position:absolute;width:230px;height:230px;border-radius:50%;background:rgba(255,255,255,.10);inset-inline-end:-80px;top:-86px}
+.app-kicker{font-size:11px;letter-spacing:.13em;color:rgba(255,255,255,.78);font-weight:600;position:relative}
+.app-name{font-size:30px;font-weight:700;margin:0;line-height:1.15;position:relative}
+body.en .app-latin{display:none}
+.app-latin{font-size:11px;letter-spacing:.24em;color:rgba(255,255,255,.62);margin-top:5px;position:relative}
+.app-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:14px;flex:1}
+.app-desc{margin:0;color:var(--muted);font-size:14.5px;line-height:1.8}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{font-size:11.5px;padding:5px 11px;border-radius:999px;background:#EFF4FC;color:#33507F;font-weight:500}
+.app-link{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:14px;color:var(--sky)}
+.app-link svg{width:14px;height:14px}
+.app-link.muted{color:#93A0B8;font-weight:500}
+.hidden{display:none !important}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.svc-num{font-family:'Instrument Serif',serif;font-size:32px;color:var(--gold);line-height:1;font-style:italic}
+.svc h3{margin:2px 0 0;font-size:19px;font-weight:600}
+.svc p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.85}
+.svc .chips{margin-top:auto;padding-top:8px}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
+.step{border-top:2px solid #E3EBF7;padding-top:20px}
+.step-num{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#EFF4FC;color:var(--ink);font-weight:700;font-size:14px}
+.step h3{margin:14px 0 8px;font-size:18.5px;font-weight:600}
+.step p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.85}
+
+/* about */
+.about{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:start}
+.about p{color:var(--muted);font-size:15.5px;line-height:1.95;margin:0 0 16px}
+.about p:last-child{margin-bottom:0}
+.facts{background:#fff;border:1px solid var(--line);border-radius:24px;padding:6px 24px}
+.fact{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:16px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.fact:last-child{border-bottom:0}
+.fact span{color:var(--muted)}
+.fact b{font-weight:600;text-align:end}
+
+/* contact */
+.cta{background:linear-gradient(140deg,#0B2D6B 0%,#16407F 55%,#1D5AA8 100%);border-radius:32px;padding:54px;color:#fff;position:relative;overflow:hidden}
+.cta::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.07);inset-inline-end:-140px;bottom:-190px}
+.cta h2{color:#fff;margin-top:0;font-size:clamp(26px,3.2vw,38px)}
+.cta p{margin:14px 0 0;color:rgba(255,255,255,.72);font-size:15.5px;line-height:1.85;max-width:48ch}
+.cta-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:28px;position:relative}
+.mail{position:relative;display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#fff;border-radius:999px;padding:13px 20px;font-size:14.5px;font-family:inherit;cursor:pointer;transition:.2s}
+.mail:hover{background:rgba(255,255,255,.2)}
+.mail svg{width:16px;height:16px}
+.mail .copied{position:absolute;top:-34px;left:50%;transform:translateX(-50%);background:#fff;color:#0B2D6B;font-size:11.5px;font-weight:600;padding:5px 11px;border-radius:999px;opacity:0;transition:opacity .25s;pointer-events:none;white-space:nowrap}
+
+.foot{border-top:1px solid var(--line);padding:32px 0;margin-top:20px}
+.foot-in{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13.5px}
+.foot-links{display:flex;gap:18px}
+.foot-links a{text-decoration:none;color:var(--muted)}
+.foot-links a:hover{color:var(--ink)}
+
+@media (max-width:960px){
+  .hero{grid-template-columns:1fr;padding:46px 0 10px;gap:26px}
+  .phone-stage{min-height:0;padding:14px 0 6px;order:2}
+  .phone{width:250px}
+  .nav{display:none}
+  .about{grid-template-columns:1fr;gap:28px}
+  .sec{padding:62px 0}
+  .cta{padding:34px 24px;border-radius:26px}
+}
+@media (max-width:560px){
+  .wrap{padding:0 18px}
+  .head-in{height:66px}
+  .brand span.name{display:none}
+  .stats{gap:18px;margin-top:28px}
+  .stat b{font-size:22px}
+  .app-name{font-size:26px}
+  .app-top{min-height:150px}
+  .filters{gap:6px}
+  .filter{padding:8px 14px;font-size:12.5px}
+  .hero-actions{gap:8px}
+  .btn{padding:12px 18px;font-size:14px}
+}
+</style>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#top">
+      <span class="mark">ح</span>
+      <span class="name" data-t="brand">حسام مصطفى</span>
+    </a>
+    <nav class="nav">
+      <a href="#work" data-t="nav.work">الأعمال</a>
+      <a href="#services" data-t="nav.services">الخدمات</a>
+      <a href="#process" data-t="nav.process">الخطوات</a>
+      <a href="#about" data-t="nav.about">عني</a>
+    </nav>
+    <div class="head-actions">
+      <button class="lang" id="langBtn" type="button" aria-label="Switch language">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/></svg>
+        <span id="langLabel">EN</span>
+      </button>
+      <a class="btn btn-ink" href="#contact" data-t="nav.cta">كلمني</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <span class="eyebrow" data-t="hero.eyebrow">متاح للعمل عن بُعد</span>
+      <h1 data-t="hero.h1">مهندس تخطيط إنتاج،<br>وباني <span class="accent">تطبيقات</span>.</h1>
+      <p class="lead" data-t="hero.lead">أنا حسام مصطفى. شغلي اليومي خطط إنتاج وأرقام في مصنع، وبرّه الشغل ببني تطبيقات عربية على الويب: للقرآن والعبادات، للقراءة، وللفلوس وشغل المصنع. من الفكرة لحد الإطلاق.</p>
+      <div class="hero-actions">
+        <a class="btn btn-ink" href="#work"><span data-t="hero.btn">شوف تطبيقاتي</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v14M6 12l6 6 6-6"/></svg>
+        </a>
+        <a class="icon-btn" href="https://t.me/hmis_96" target="_blank" rel="noopener" aria-label="Telegram">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 20c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.8-8c.4-.3-.1-.5-.6-.2L6.7 13.3 2.5 12c-1-.3-1-1 .2-1.5l18-7c.8-.3 1.5.2 1.2.8z"/></svg>
+        </a>
+        <a class="icon-btn" href="https://github.com/Hosam-Mostafa96" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.9c-2.8.6-3.4-1.3-3.4-1.3-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .3.3.6.9.6 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+        </a>
+        <a class="icon-btn" href="mailto:hosammostafa1996@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+        </a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b data-t="stat.apps.n">٧</b><span data-t="stat.apps">تطبيقات منشورة</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><b data-t="stat.users.n">+٤٠٠</b><span data-t="stat.users">مستخدم مسجّل</span></div>
+      </div>
+    </div>
+
+    <div class="phone-stage">
+      <div class="phone">
+        <div class="phone-screen">
+          <div class="notch"></div>
+          <div class="p-status"><span>٩:٤١</span><span>◍ ◍ ▮</span></div>
+          <div class="p-title" data-t="phone.title">تطبيقاتي</div>
+          <div class="p-sub" data-t="phone.sub">كل واحد شغّال على الإنترنت</div>
+          <div class="app-grid">
+            <a class="tile" href="https://raficquran.vercel.app" target="_blank" rel="noopener"><i data-t="tile.rafiq.i" style="background:linear-gradient(150deg,#1C7A57,#0E4B34)">ر</i><span data-t="tile.rafiq">رفيق</span></a>
+            <a class="tile" href="https://track-your-soul.vercel.app" target="_blank" rel="noopener"><i data-t="tile.awrad.i" style="background:linear-gradient(150deg,#C99136,#8A5A17)">أ</i><span data-t="tile.awrad">أوراد</span></a>
+            <a class="tile" href="https://suhba-alhosna.vercel.app" target="_blank" rel="noopener"><i data-t="tile.suhba.i" style="background:linear-gradient(150deg,#3568B4,#0B2D6B)">ص</i><span data-t="tile.suhba">صُحبة</span></a>
+            <a class="tile" href="https://waraq-app-iota.vercel.app" target="_blank" rel="noopener"><i data-t="tile.waraq.i" style="background:linear-gradient(150deg,#7558AE,#3B2A6B)">و</i><span data-t="tile.waraq">وَرَق</span></a>
+            <a class="tile" href="https://mywallet-beta-ten.vercel.app" target="_blank" rel="noopener"><i data-t="tile.wallet.i" style="background:linear-gradient(150deg,#18849A,#0B4B5A)">م</i><span data-t="tile.wallet">مصروفاتي</span></a>
+            <a class="tile" href="https://ai-journal-taupe.vercel.app" target="_blank" rel="noopener"><i data-t="tile.daftar.i" style="background:linear-gradient(150deg,#B04562,#6B2136)">د</i><span data-t="tile.daftar">دفتر</span></a>
+          </div>
+          <div class="p-card">
+            <b data-t="phone.card">عربي · PWA · أوفلاين</b>
+            <span data-t="phone.cardp">تفتح من المتصفح وتتثبّت على الشاشة الرئيسية زي أي تطبيق.</span>
+          </div>
+          <div class="p-hint" data-t="phone.hint">دوس على أي تطبيق يفتحلك</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow" data-t="work.eyebrow">أعمالي</span>
+          <h2 data-t="work.h2">تطبيقات شغّالة.</h2>
+          <p class="sec-note" data-t="work.note">مش نماذج ولا صور. دي تطبيقات منشورة، فيها مستخدمين، وبتتحدّث باستمرار.</p>
+        </div>
+        <div class="filters" id="filters">
+          <button class="filter on" type="button" data-cat="all" data-t="f.all">الكل</button>
+          <button class="filter" type="button" data-cat="quran" data-t="f.quran">قرآن وعبادات</button>
+          <button class="filter" type="button" data-cat="read" data-t="f.read">قراءة ومعرفة</button>
+          <button class="filter" type="button" data-cat="work" data-t="f.work">إنتاج ومال</button>
+        </div>
+      </div>
+
+      <div class="grid" id="grid">
+        <a class="app" data-cat="quran" href="https://raficquran.vercel.app" target="_blank" rel="noopener">
+          <div class="app-top" style="background:linear-gradient(145deg,#1C7A57,#0C4630)">
+            <span class="app-kicker" data-t="a1.kicker">تطبيق قرآن</span>
+            <div>
+              <h3 class="app-name" data-t="a1.name">رفيق</h3>
+              <div class="app-latin">RAFIQ</div>
+            </div>
+          </div>
+          <div class="app-body">
+            <p class="app-desc" data-t="a1.desc">رفيقك في رحلة القرآن: مكتبة معرفية خاصة، مراجعة متباعدة، منهجية من ٢٢ خطوة، ومجتمع للتدبر.</p>
+            <div class="chips"><span class="chip">React</span><span class="chip">Supabase</span><span class="chip">PWA</span></div>
+            <span class="app-link"><span data-t="open">افتح التطبيق</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </div>
+        </a>
+
+        <a class="app" data-cat="quran" href="https://track-your-soul.vercel.app" target="_blank" rel="noopener">
+          <div class="app-top" style="background:linear-gradient(145deg,#C99136,#7E5013)">
+            <span class="app-kicker" data-t="a2.kicker">متابعة عبادات</span>
+            <div>
+              <h3 class="app-name" data-t="a2.name">أوراد</h3>
+              <div class="app-latin">AWRAD</div>
+            </div>
+          </div>
+          <div class="app-body">
+            <p class="app-desc" data-t="a2.desc">متابعة العبادات والأوراد اليومية: أهداف وأوسمة وتذكيرات على الموبايل، ومجتمع «صحبة» للتدبر.</p>
+            <div class="chips"><span class="chip">Firebase</span><span class="chip">Web Push</span><span class="chip">Gemini</span></div>
+            <span class="app-link"><span data-t="open">افتح التطبيق</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </div>
+        </a>
+
+        <a class="app" data-cat="quran" href="https://suhba-alhosna.vercel.app" target="_blank" rel="noopener">
+          <div class="app-top" style="background:linear-gradient(145deg,#3568B4,#0B2D6B)">
+            <span class="app-kicker" data-t="a3.kicker">مصاحبة الأسماء</span>
+            <div>
+              <h3 class="app-name" data-t="a3.name">صُحبة</h3>
+              <div class="app-latin">SUHBA</div>
+            </div>
+          </div>
+          <div class="app-body">
+            <p class="app-desc" data-t="a3.desc">مصاحبة أسماء الله الحسنى عبر ٨ مراحل، مع دفتر مصاحبة شخصي ومساعد ذكي يرتّب أفكارك من غير ما يغيّر كلامك.</p>
+            <div class="chips"><span class="chip">React</span><span class="chip">Supabase</span><span class="chip">Gemini</span></div>
+            <span class="app-link"><span data-t="open">افتح التطبيق</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </div>
+        </a>
+
+        <a class="app" data-cat="read" href="https://waraq-app-iota.vercel.app" target="_blank" rel="noopener">
+          <div class="app-top" style="background:linear-gradient(145deg,#7558AE,#392767)">
+            <span class="app-kicker" data-t="a4.kicker">قراءة ومعرفة</span>
+            <div>
+              <h3 class="app-name" data-t="a4.name">وَرَق</h3>
+              <div class="app-latin">WARAQ</div>
+            </div>
+          </div>
+          <div class="app-body">
+            <p class="app-desc" data-t="a4.desc">مكتبة PDF شخصية: افتح الكتاب من غير ما يترفع، ظلّل المقاطع اللي تعجبك، ولخّص بالذكاء الاصطناعي، وكل ده شغّال أوفلاين.</p>
+            <div class="chips"><span class="chip">Neon</span><span class="chip">pgvector</span><span class="chip">PWA</span></div>
+            <span class="app-link"><span data-t="open">افتح التطبيق</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </div>
+        </a>
+
+        <a class="app" data-cat="work" href="https://mywallet-beta-ten.vercel.app" target="_blank" rel="noopener">
+          <div class="app-top" style="background:linear-gradient(145deg,#18849A,#0A4655)">
+            <span class="app-kicker" data-t="a5.kicker">فلوس</span>
+            <div>
+              <h3 class="app-name" data-t="a5.name">مصروفاتي</h3>
+              <div class="app-latin">MYWALLET</div>
+            </div>
+          </div>
+          <div class="app-body">
+            <p class="app-desc" data-t="a5.desc">تتبّع المصروفات الشهرية: سجل معاملات مرتب بالأحدث، وملخص لكل شهر، وتقدر ترجع لأي شهر فات.</p>
+            <div class="chips"><span class="chip">React</span><span class="chip">Firebase</span></div>
+            <span class="app-link"><span data-t="open">افتح التطبيق</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </div>
+        </a>
+
+        <a class="app" data-cat="read" href="https://ai-journal-taupe.vercel.app" target="_blank" rel="noopener">
+          <div class="app-top" style="background:linear-gradient(145deg,#B04562,#662033)">
+            <span class="app-kicker" data-t="a6.kicker">يوميات</span>
+            <div>
+              <h3 class="app-name" data-t="a6.name">دفتر</h3>
+              <div class="app-latin">DAFTAR</div>
+            </div>
+          </div>
+          <div class="app-body">
+            <p class="app-desc" data-t="a6.desc">دفتر يوميات بيحلّل اللي بتكتبه بالذكاء الاصطناعي، ويرجّعلك صورة أوضح لأفكارك ومشاعرك على مدار الأيام.</p>
+            <div class="chips"><span class="chip">React</span><span class="chip">Gemini</span></div>
+            <span class="app-link"><span data-t="open">افتح التطبيق</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </div>
+        </a>
+
+        <div class="app" data-cat="work">
+          <div class="app-top" style="background:linear-gradient(145deg,#3A4A63,#1D2635)">
+            <span class="app-kicker" data-t="a7.kicker">مشروع عمل</span>
+            <div>
+              <h3 class="app-name" data-t="a7.name">متابعة الإنتاج</h3>
+              <div class="app-latin">PRODUCTION BOARD</div>
+            </div>
+          </div>
+          <div class="app-body">
+            <p class="app-desc" data-t="a7.desc">لوحة متابعة خطة الإنتاج لأقسام المصنع: المخطط والفعلي ونسبة التحقيق لكل قسم، وكارت لكل صنف بلونه. بيانات شغل حقيقية، فمش منشورة للعامة.</p>
+            <div class="chips"><span class="chip">React</span><span class="chip">Vite</span><span class="chip">Vercel</span></div>
+            <span class="app-link muted" data-t="internal">داخلية، مش متاحة للعامة</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow" data-t="svc.eyebrow">خدماتي</span>
+          <h2 data-t="svc.h2">إزاي أقدر أساعد.</h2>
+        </div>
+      </div>
+      <div class="svc-grid">
+        <div class="svc">
+          <span class="svc-num">01</span>
+          <h3 data-t="svc1.h">بناء تطبيق ويب أو PWA</h3>
+          <p data-t="svc1.p">من الفكرة للّينك: واجهة عربية RTL، تسجيل دخول، قاعدة بيانات وصلاحيات، وتثبيت على الشاشة الرئيسية زي أي تطبيق.</p>
+          <div class="chips"><span class="chip">React</span><span class="chip">Vite</span><span class="chip">Supabase</span><span class="chip">Firebase</span></div>
+        </div>
+        <div class="svc">
+          <span class="svc-num">02</span>
+          <h3 data-t="svc2.h">لوحات متابعة وتقارير</h3>
+          <p data-t="svc2.p">أحوّل أرقام الشغل اليومية لصفحة واحدة تعرف منها المخطط والفعلي ونسبة التحقيق لكل قسم وصنف، وتفتحها من الموبايل في ثانية.</p>
+          <div class="chips"><span class="chip">Dashboards</span><span class="chip">Google Sheets</span><span class="chip">Excel</span></div>
+        </div>
+        <div class="svc">
+          <span class="svc-num">03</span>
+          <h3 data-t="svc3.h">الذكاء الاصطناعي جوّه التطبيق</h3>
+          <p data-t="svc3.p">أضيف ميزات ذكية حقيقية: تلخيص، تنظيم، تحليل، بمفاتيح آمنة على السيرفر وتكلفة تشغيل منخفضة.</p>
+          <div class="chips"><span class="chip">Gemini</span><span class="chip">Server routes</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow" data-t="proc.eyebrow">الطريقة</span>
+          <h2 data-t="proc.h2">من الفكرة للإطلاق.</h2>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">01</span>
+          <h3 data-t="p1.h">الفكرة والمواصفات</h3>
+          <p data-t="p1.p">نحدد مين اللي هيستخدم التطبيق، وإيه أهم ٣ حاجات لازم تشتغل من أول يوم، ونكتبها مواصفات واضحة.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">02</span>
+          <h3 data-t="p2.h">البناء والمراجعة</h3>
+          <p data-t="p2.p">أبني على مراحل، وكل مرحلة بتشوفها شغّالة على لينك تجربة، تجرّبها من فونك وتقول ملاحظاتك قبل ما نكمّل.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">03</span>
+          <h3 data-t="p3.h">الإطلاق والتحسين</h3>
+          <p data-t="p3.p">ننشر على لينك ثابت، نضيف التثبيت على الشاشة الرئيسية، ونتابع أول ملاحظات المستخدمين ونظبّط على أساسها.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="about">
+    <div class="wrap about">
+      <div>
+        <span class="eyebrow" data-t="about.eyebrow">عني</span>
+        <h2 data-t="about.h2">حسام مصطفى.</h2>
+        <p data-t="about.p1">مهندس تخطيط إنتاج. شغلي اليومي خطط وأرقام إنتاج في مصنع، وبرّه الشغل ببني تطبيقات عربية بتخدم حاجات بحبها: القرآن، والعبادات، والقراءة، والفلوس.</p>
+        <p data-t="about.p2">بستخدم أدوات الذكاء الاصطناعي في البناء، وبكتب وأراجع كل تفصيلة بنفسي: قاعدة البيانات، الصلاحيات، شكل الشاشة على الموبايل، وإزاي المستخدم يوصل لأول فايدة في أقل من دقيقة.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><span data-t="fact1.k">الشغل الأساسي</span><b data-t="fact1.v">مهندس تخطيط إنتاج</b></div>
+        <div class="fact"><span data-t="fact2.k">برّه الشغل</span><b data-t="fact2.v">باني تطبيقات مستقلة، ٧ تطبيقات</b></div>
+        <div class="fact"><span data-t="fact3.k">الأدوات</span><b>React · Supabase · Firebase · Vercel</b></div>
+        <div class="fact"><span data-t="fact4.k">الذكاء الاصطناعي</span><b>Google AI Studio · Gemini</b></div>
+        <div class="fact"><span data-t="fact5.k">اللغة</span><b data-t="fact5.v">عربي (أساسي) · إنجليزي</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2 data-t="cta.h">نبدأ من فكرة؟</h2>
+        <p data-t="cta.p">لو عندك فكرة تطبيق أو محتاج لوحة متابعة لشغلك، ابعتلي. بقولك بصراحة لو الحاجة ممكنة، وبنبدأ بأصغر نسخة تشتغل.</p>
+        <div class="cta-row">
+          <button class="mail" id="copyMail" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+            <span>hosammostafa1996@gmail.com</span>
+            <span class="copied" id="copied" data-t="cta.copied">تم النسخ</span>
+          </button>
+          <a class="btn btn-light" href="https://t.me/hmis_96" target="_blank" rel="noopener" data-t="cta.tg">كلّمني على تليجرام</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span data-t="foot.copy">© ٢٠٢٦ حسام مصطفى</span>
+    <div class="foot-links">
+      <a href="https://github.com/Hosam-Mostafa96" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://t.me/hmis_96" target="_blank" rel="noopener">Telegram</a>
+      <a href="mailto:hosammostafa1996@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const EN = {
+  "brand":"Hosam Mostafa",
+  "nav.work":"Work","nav.services":"Services","nav.process":"Process","nav.about":"About","nav.cta":"Let's talk",
+  "hero.eyebrow":"AVAILABLE FOR REMOTE WORK",
+  "hero.h1":"Production planning engineer,<br>and <span class=\"accent\">app builder</span>.",
+  "hero.lead":"I'm Hosam Mostafa. By day I plan factory production; outside work I build Arabic web apps، for the Quran and worship, for reading, and for money and the factory floor. From idea to launch.",
+  "hero.btn":"See my apps",
+  "stat.apps.n":"7","stat.apps":"published apps","stat.users.n":"400+","stat.users":"signed-up users",
+  "phone.card":"Arabic · PWA · offline","phone.cardp":"Opens in the browser and installs to the home screen like any app.","phone.title":"My apps","phone.sub":"All of them live on the web","phone.hint":"Tap any app to open it",
+  "tile.rafiq.i":"R","tile.awrad.i":"A","tile.suhba.i":"S","tile.waraq.i":"W","tile.wallet.i":"M","tile.daftar.i":"D","tile.rafiq":"Rafiq","tile.awrad":"Awrad","tile.suhba":"Suhba","tile.waraq":"Waraq","tile.wallet":"MyWallet","tile.daftar":"Daftar",
+  "work.eyebrow":"PORTFOLIO","work.h2":"Apps that ship.",
+  "work.note":"Not mockups. These are live, have real users, and keep getting updated.",
+  "f.all":"All","f.quran":"Quran & worship","f.read":"Reading","f.work":"Production & money",
+  "open":"Open app","internal":"Internal، not public",
+  "a1.kicker":"QURAN APP","a1.name":"Rafiq","a1.desc":"A companion for the Quran: a private knowledge library, spaced review, a 22-step methodology, and a community for reflection.",
+  "a2.kicker":"WORSHIP TRACKER","a2.name":"Awrad","a2.desc":"Daily worship and awrad tracking: goals, badges, phone reminders, and a «Suhba» community feed.",
+  "a3.kicker":"NAMES OF ALLAH","a3.name":"Suhba","a3.desc":"Companionship with the names of Allah across 8 stages, with a private journal and an assistant that organises your notes without changing your words.",
+  "a4.kicker":"READING","a4.name":"Waraq","a4.desc":"A personal PDF library: open a book without uploading it, highlight the passages you like, and summarise with AI، all working offline.",
+  "a5.kicker":"MONEY","a5.name":"MyWallet","a5.desc":"Monthly expense tracking: a transaction log sorted newest first, a summary for each month, and every past month still there.",
+  "a6.kicker":"JOURNAL","a6.name":"Daftar","a6.desc":"A journal that analyses what you write with AI and gives you a clearer picture of your thoughts and moods over time.",
+  "a7.kicker":"WORK PROJECT","a7.name":"Production Board","a7.desc":"A production plan board for factory departments: planned vs actual and achievement rate per department, and a coloured card per item. Real work data, so it stays private.",
+  "svc.eyebrow":"SERVICES","svc.h2":"How I can help.",
+  "svc1.h":"Web app or PWA","svc1.p":"From idea to a live link: Arabic RTL interface, sign-in, database and permissions, and installable to the home screen like a native app.",
+  "svc2.h":"Dashboards and reports","svc2.p":"I turn daily factory numbers into one page that shows planned, actual and achievement rate per department and item، opened from a phone in a second.",
+  "svc3.h":"AI inside the app","svc3.p":"Real, useful AI features: summarising, organising, analysis، with keys kept on the server and low running cost.",
+  "proc.eyebrow":"PROCESS","proc.h2":"From idea to launch.",
+  "p1.h":"Plan the first version","p1.p":"We agree who uses it and the three things that must work on day one, and write that down as a clear spec.",
+  "p2.h":"Build and review","p2.p":"I build in stages. Each stage lands on a preview link you open on your phone and comment on before we move on.",
+  "p3.h":"Launch and refine","p3.p":"We publish on a stable link, add home-screen install, and tune it with the first round of user feedback.",
+  "about.eyebrow":"ABOUT","about.h2":"Hosam Mostafa.",
+  "about.p1":"I'm a production planning engineer. My day job is factory plans and numbers; outside it I build Arabic apps for things I care about: the Quran, worship, reading and money.",
+  "about.p2":"I build with AI tools, but I write and review every detail myself: the database, the permissions, how the screen looks on a phone, and how fast a user reaches their first useful moment.",
+  "fact1.k":"Day job","fact1.v":"Production planning engineer",
+  "fact2.k":"Outside work","fact2.v":"Independent app builder، 7 apps",
+  "fact3.k":"Tools","fact4.k":"AI","fact5.k":"Language","fact5.v":"Arabic (native) · English",
+  "cta.h":"Start from an idea?","cta.p":"If you have an app idea or need a board for your work, message me. I'll tell you plainly whether it's doable, and we start with the smallest version that works.",
+  "cta.copied":"Copied","cta.tg":"Message me on Telegram",
+  "foot.copy":"© 2026 Hosam Mostafa"
+};
+
+const originals = new Map();
+document.querySelectorAll('[data-t]').forEach(el => originals.set(el, el.innerHTML));
+let lang = 'ar';
+
+function applyLang(next){
+  lang = next;
+  const html = document.documentElement;
+  const isEn = lang === 'en';
+  html.lang = isEn ? 'en' : 'ar';
+  html.dir = isEn ? 'ltr' : 'rtl';
+  document.body.classList.toggle('en', isEn);
+  document.querySelectorAll('[data-t]').forEach(el => {
+    const key = el.dataset.t;
+    el.innerHTML = isEn ? (EN[key] ?? originals.get(el)) : originals.get(el);
+  });
+  document.getElementById('langLabel').textContent = isEn ? 'AR' : 'EN';
+  try { localStorage.setItem('site-lang', lang); } catch(e) {}
+}
+
+document.getElementById('langBtn').addEventListener('click', () => applyLang(lang === 'ar' ? 'en' : 'ar'));
+
+document.querySelectorAll('.filter').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter').forEach(b => b.classList.toggle('on', b === btn));
+    const cat = btn.dataset.cat;
+    document.querySelectorAll('#grid .app').forEach(card => {
+      card.classList.toggle('hidden', cat !== 'all' && card.dataset.cat !== cat);
+    });
+  });
+});
+
+const copyBtn = document.getElementById('copyMail');
+const copied = document.getElementById('copied');
+copyBtn.addEventListener('click', async () => {
+  const mail = 'hosammostafa1996@gmail.com';
+  try { await navigator.clipboard.writeText(mail); } catch(e) {
+    const t = document.createElement('textarea');
+    t.value = mail; document.body.appendChild(t); t.select();
+    document.execCommand('copy'); t.remove();
+  }
+  copied.classList.add('show');
+  copyBtn.querySelector('.copied').style.opacity = 1;
+  setTimeout(() => { copyBtn.querySelector('.copied').style.opacity = 0; }, 1800);
+});
+copyBtn.querySelector('.copied').style.opacity = 0;
+copyBtn.querySelector('.copied').style.transition = 'opacity .25s';
+
+const q = new URLSearchParams(location.search).get('lang');
+if (q === 'en' || q === 'ar') { applyLang(q); }
+else { try { const saved = localStorage.getItem('site-lang'); if (saved === 'en') applyLang('en'); } catch(e) {} }
+</script>
+
+</body>
+</html>
